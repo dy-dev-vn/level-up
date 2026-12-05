@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.4"
 gem "pg", "~> 1.1"
 gem "puma", ">= 5.0"
 gem "propshaft"
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 gem "vite_rails", "~> 3.11"
 gem "bcrypt", "~> 3.1"
 gem "bootsnap", require: false
